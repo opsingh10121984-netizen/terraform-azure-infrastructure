@@ -8,6 +8,10 @@ rgs = {
     rg_name  = "rg_prod_new"
     location = "centralindia"
   }
+   rg3 = {
+    rg_name  = "rg_prod_new1"
+    location = "centralindia"
+  }
 }
 
 vnets = {
