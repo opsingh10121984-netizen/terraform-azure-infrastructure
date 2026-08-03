@@ -6,12 +6,16 @@ on:
       - main
 
 jobs:
-  hello:
+  terraform:
     runs-on: ubuntu-latest
 
     steps:
+
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Print Message
-        run: echo "Hello Om! GitHub Actions is working successfully."
+      - name: Setup Terraform
+        uses: hashicorp/setup-terraform@v3
+
+      - name: Check Terraform Version
+        run: terraform --version
