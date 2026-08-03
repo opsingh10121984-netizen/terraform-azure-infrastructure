@@ -3,7 +3,7 @@ name: Terraform CI
 on:
   push:
     branches:
-      - main
+      - opsingh10121984-netizen-patch-1
 
 jobs:
   hello:
